@@ -10,7 +10,7 @@
     :root { --green:#153c55; --deep:#0b263c; --cream:#eef5f8; --paper:#f9fcfd; --gold:#9dc8de; --ink:#1b394d; --muted:#527185; --line:#cbdce5; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--cream); color:var(--ink); font-family:'Unbounded',Arial,sans-serif; }
+    body { margin:0; background:var(--cream); color:var(--ink); }
     a { color:inherit; }
     button { font:inherit; }
     .hero { min-height:780px; min-height:100svh; position:relative; overflow:hidden; display:flex; flex-direction:column; background:radial-gradient(circle at 50% 22%,#365b4b 0%,var(--green) 48%,var(--deep) 100%); color:#fff9e8; text-align:center; }
@@ -470,12 +470,46 @@ footer{padding:52px 18px 78px}
 .music-toggle:before{content:"♫";font-size:21px}
 .music-toggle[aria-label^="Включить"]:after{content:"";position:absolute;inset:50% 8px auto;height:2px;background:white;transform:rotate(-45deg)}
 }
-</style></head>
+</style><link rel="preload" href="assets/TildaSans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family:"Tilda Sans";
+  src:url("assets/TildaSans.woff2") format("woff2");
+  font-weight:300 900;
+  font-display:swap;
+}
+body {font-family:"Tilda Sans",Arial,sans-serif}
+.nav,.nav-links,.date-line,.scroll-cue,.event time,.invitation-overlay {font-family:Unbounded,Arial,sans-serif}
+.nav-links,.event time,h2 {font-weight:500}
+.hero h1 {font-weight:600}
+.hero .hero-lead {font-size:clamp(20px,2vw,27px);line-height:1.35;font-weight:500;max-width:530px;text-wrap:balance}
+.intro h2 {text-wrap:balance}
+.intro p {font-size:21px;line-height:1.38}
+.section-label,.day-label span {font-weight:600;font-size:13px}
+.program-heading p,.event p {font-size:18px;line-height:1.4}
+.event h3 {font-size:22px;font-weight:600}
+.event .parking-note,.footer-credit {font-size:14px}
+.detail p,.gifts p,#answer p,#place address {font-size:20px;line-height:1.45;font-weight:400}
+.gifts strong,.gifts p:last-child {font-weight:600}
+.button,#place .button {font-size:15px;font-weight:700}
+#answer .telegram-bubble {font-size:17px}
+.open-invitation {font-family:"Tilda Sans",Arial,sans-serif;font-weight:700;font-size:clamp(18px,5.1cqw,35px)}
+@media(max-width:750px){
+  .hero .hero-lead {max-width:340px;font-size:20px}
+  .intro p {font-size:18px;margin:12px auto;line-height:1.4}
+  .program-wrap .event h3 {font-size:19px}
+  .program-heading p,.event p,.detail p,.gifts p,#answer p,#place address {font-size:18px;line-height:1.4}
+  #place .button {font-size:14px}
+  .section-label,.day-label span {font-size:12px}
+  .desktop-outfits h3 {font-size:clamp(14px,4.35vw,19px)}
+}
+</style>
+</head>
 <body class="invite-locked">
   <div class="invitation-overlay" id="invitation-overlay" role="dialog" aria-modal="true" aria-label="Свадебное приглашение">
     <div class="invitation-card"><div class="envelope" id="envelope" aria-hidden="true"><div class="envelope-front"></div><div class="envelope-flap"></div><div class="envelope-label">Приглашение<span class="winter-date">К + Л · 26.02.27</span></div></div><button class="open-invitation" id="open-invitation" type="button" aria-label="Открыть конверт">Открыть конверт</button></div>
   </div>
-  <audio id="wedding-music" src="assets/wedding-music.mp3" preload="none" loop></audio>
+  <audio id="wedding-music" src="assets/wedding-music.mp3?v=676a32e4" preload="none" loop></audio>
   <button class="music-toggle" id="music-toggle" type="button" aria-label="Выключить Токсиса">♫ Выключить Токсиса</button>
   <header class="hero" id="top">
     <nav class="nav" aria-label="Навигация">
