@@ -286,12 +286,13 @@ html:has(.invite-locked),body.invite-locked{overflow:hidden;overscroll-behavior:
 }
 .gifts{background:#fffdf8}
 .gifts .section{display:grid;grid-template-columns:1.04fr 1fr;gap:5%;align-items:center;padding-block:clamp(52px,6vw,90px)}
-.gifts img{width:100%;display:block;mix-blend-mode:multiply}
+.gifts .coffee-art{width:100%;overflow:hidden}
+.gifts .coffee-art img{width:100%;height:auto;display:block;transform:scale(1.14);border:0;box-shadow:none}
 .gifts h2{font-size:clamp(26px,3vw,42px);letter-spacing:-.045em;line-height:1.2;margin:0 0 24px;text-wrap:balance}
 .gifts p{font-size:clamp(1rem,1.22vw,1.125rem);line-height:1.75;color:#385970;margin:0 0 16px;font-weight:350}
 .gifts strong,.gifts p:last-child{font-weight:550;color:#153c55}
 .gifts p:last-child{margin:24px 0 0}
-@media(max-width:750px){.gifts .section{display:flex;flex-direction:column;gap:28px;max-width:510px}.gifts img{max-width:420px}}
+@media(max-width:750px){.gifts .section{display:flex;flex-direction:column;gap:28px;max-width:510px}.gifts .coffee-art{max-width:420px}}
 @media(prefers-reduced-motion:reduce){.invitation-overlay,.invitation-overlay *{animation:none!important;transition:none!important}}
 .desktop-outfits,.desktop-intro {display:none}
 /* Keep the mountain crest below the scroll cue as the header grows. */
@@ -456,7 +457,7 @@ footer{clip-path:url(#wavefoot);padding-top:calc(40px + 3vw)}
 #place .winter-orb{width:72%}
 #place .button{font-size:10px;padding:15px 18px}
 .gifts .section{padding:60px 0 94px;gap:15px}
-.gifts img{width:85%}
+.gifts .coffee-art{width:85%}
 #answer{padding:76px 7% calc(46vw + 48px)}
 #answer .rsvp-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 10vw}
 #answer h2{font-size:clamp(17px,5vw,25px)}
@@ -771,7 +772,7 @@ function startIce(reveal,reduced){
 </svg></div></section>
     </div><section class="gifts" id="gifts" aria-labelledby="gift-title">
       <div class="section">
-        <img src="assets/coffee.webp" width="1402" height="1122" style="height:auto" loading="lazy" alt="Вдвоём готовим капучино на кухне с видом на заснеженные ели">
+        <div class="coffee-art"><img src="assets/coffee-winter.webp" width="1402" height="1122" loading="lazy" alt="Лёша и Катя берут чашки капучино у окна с видом на заснеженные горы"></div>
         <div><h2 id="gift-title">Пожелания к подаркам</h2>
           <p>Друзья! Мы большие <strong>КОФЕманы</strong> и с недавнего времени развиваем домашнюю кофейню<span class="pc-end">.</span></p>
           <p>Поэтому вместо букетов и бутылочки согревающего будем очень рады подарочным сертификатам <strong>Tasty Coffee</strong> (они классные ребята!)<span class="pc-end">.</span></p>
