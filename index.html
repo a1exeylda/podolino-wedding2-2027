@@ -650,7 +650,11 @@ function startIce(reveal,reduced){
   };
 }
 </script>
-</head>
+<style>
+.greeting{text-align:center;min-width:0}
+.intro video.video-placeholder{display:block;object-fit:cover;cursor:pointer;background:#164460;overflow:hidden}
+#greeting-button{margin-top:24px;padding:13px 22px;min-height:48px;letter-spacing:0;text-transform:none;font:600 clamp(16px,2vw,19px)/1.2 "Tilda Sans",sans-serif}
+</style></head>
 <body class="invite-locked">
   <div class="invitation-overlay" id="invitation-overlay" role="dialog" aria-modal="true" aria-label="Свадебное приглашение">
     <div class="invitation-card"><div class="envelope" id="envelope" aria-hidden="true"><div class="envelope-front"></div><div class="envelope-flap"></div><div class="envelope-label">Приглашение<span class="winter-date">К + Л · 26.02.27</span></div></div><button class="open-invitation" id="open-invitation" type="button" aria-label="Открыть конверт">Открыть конверт</button></div>
@@ -659,7 +663,7 @@ function startIce(reveal,reduced){
     <canvas aria-hidden="true"></canvas>
     <button id="strike" type="button"><span><strong>Разбейте лед</strong></span></button>
   </div>
-  <audio id="wedding-music" src="assets/wedding-music.mp3?v=676a32e4" preload="none" loop></audio>
+  <audio id="wedding-music" src="assets/wedding-music.mp3?v=ice-40-240" preload="none" loop></audio>
   <button class="music-toggle" id="music-toggle" type="button" aria-label="Выключить музыку">♫ Выключить музыку</button>
   <header class="hero" id="top">
     <nav class="nav" aria-label="Навигация">
@@ -684,7 +688,10 @@ function startIce(reveal,reduced){
       <p>Ближе к вечеру переодеваемся и отправляемся в ЧУМ! Да-да, именно там будет банкет</p>
       <p>А на следующее утро позавтракаем и, если останутся силы, сходим в баню</p></div>
       <div class="mobile-intro"><h2 id="intro-title"><span class="fixed-heading-line">Прекрасный повод</span><span class="fixed-heading-line">встретиться всем</span><span class="fixed-heading-line">вместе зимой</span></h2><p>Днем покатаемся на лыжах, сноубордах и коньках, вечером соберемся в чуме - отпразднуем, споем и потанцуем. На следующее утро - позавтракаем и насладимся баней<span class="pc-end">.</span></p></div>
-      <div><div class="video-placeholder" role="img" aria-label="Место для нашего видеообращения"></div><div class="video-caption">Мы тут что-то важное говорим —<br>послушайте</div></div>
+      <div class="greeting">
+<video class="video-placeholder" id="greeting" playsinline preload="none" poster="assets/mountains.webp" src="assets/greeting.mp4" aria-label="Обращение Кати и Леши"></video>
+<button type="button" class="button" id="greeting-button" aria-controls="greeting">Тут жених с невестой говорят</button>
+</div>
     </section>
 <div class="background-scene rink-scene" aria-hidden="true"><svg viewBox="0 0 1440 440" preserveAspectRatio="xMidYMax meet"><path d="M0 304q400-35 750-10t690 10v136H0z" fill="#dcecf3" /><g transform="translate(70 340) scale(0.65)"><ellipse cx="0" cy="2" rx="44" ry="5" fill="#7398aa" opacity=".16" /><path d="M-5 0h10v-23H-5z" fill="#6094ab" /><path d="M0-132-31-70h16l-29 44h23L-56 0H56L21-26h23L15-70h16z" fill="#6094ab" /><path d="M0-132-21-91h42zM0-76-31-31h62z" fill="#cce9f2" opacity=".65" /></g><g transform="translate(195 323) scale(0.75)"><ellipse cx="0" cy="2" rx="44" ry="5" fill="#7398aa" opacity=".16" /><path d="M-5 0h10v-23H-5z" fill="#6094ab" /><path d="M0-132-31-70h16l-29 44h23L-56 0H56L21-26h23L15-70h16z" fill="#6094ab" /><path d="M0-132-21-91h42zM0-76-31-31h62z" fill="#cce9f2" opacity=".65" /></g><g transform="translate(285 306) scale(0.4)"><ellipse cx="0" cy="2" rx="44" ry="5" fill="#7398aa" opacity=".16" /><path d="M-5 0h10v-23H-5z" fill="#6094ab" /><path d="M0-132-31-70h16l-29 44h23L-56 0H56L21-26h23L15-70h16z" fill="#6094ab" /><path d="M0-132-21-91h42zM0-76-31-31h62z" fill="#cce9f2" opacity=".65" /></g><g transform="translate(1185 309) scale(0.42)"><ellipse cx="0" cy="2" rx="44" ry="5" fill="#7398aa" opacity=".16" /><path d="M-5 0h10v-23H-5z" fill="#6094ab" /><path d="M0-132-31-70h16l-29 44h23L-56 0H56L21-26h23L15-70h16z" fill="#6094ab" /><path d="M0-132-21-91h42zM0-76-31-31h62z" fill="#cce9f2" opacity=".65" /></g><g transform="translate(1290 328) scale(0.72)"><ellipse cx="0" cy="2" rx="44" ry="5" fill="#7398aa" opacity=".16" /><path d="M-5 0h10v-23H-5z" fill="#6094ab" /><path d="M0-132-31-70h16l-29 44h23L-56 0H56L21-26h23L15-70h16z" fill="#6094ab" /><path d="M0-132-21-91h42zM0-76-31-31h62z" fill="#cce9f2" opacity=".65" /></g><g transform="translate(1400 347) scale(0.55)"><ellipse cx="0" cy="2" rx="44" ry="5" fill="#7398aa" opacity=".16" /><path d="M-5 0h10v-23H-5z" fill="#6094ab" /><path d="M0-132-31-70h16l-29 44h23L-56 0H56L21-26h23L15-70h16z" fill="#6094ab" /><path d="M0-132-21-91h42zM0-76-31-31h62z" fill="#cce9f2" opacity=".65" /></g><ellipse cx="725" cy="349" rx="410" ry="74" fill="#98c9df" stroke="#fcffff" stroke-width="8" /><path d="M315 349C315 250 1135 250 1135 349L1135 326C1135 227 315 227 315 326Z" fill="#f6fbfd" stroke="#719eb4" stroke-width="2"/><path d="M315 326C315 227 1135 227 1135 326" fill="none" stroke="#b7737d" stroke-width="5"/><ellipse cx="725" cy="349" rx="330" ry="48" fill="none" stroke="#cae6f2" stroke-width="3" /><path d="M290 340V172M1160 340V172" stroke="#59859b" stroke-width="5" /><path d="M290 187q435 28 870 0" stroke="#839fab" stroke-width="2" fill="none" /><circle cx="414.5" cy="192.04" r="3.7" fill="#ffe0a5" /><circle cx="492.0" cy="195.96" r="3.7" fill="#ffe0a5" /><circle cx="569.5" cy="198.76" r="3.7" fill="#ffe0a5" /><circle cx="647.0" cy="200.44" r="3.7" fill="#ffe0a5" /><circle cx="724.5" cy="201.0" r="3.7" fill="#ffe0a5" /><circle cx="802.0" cy="200.44" r="3.7" fill="#ffe0a5" /><circle cx="879.5" cy="198.76" r="3.7" fill="#ffe0a5" /><circle cx="957.0" cy="195.96" r="3.7" fill="#ffe0a5" /><circle cx="1034.5" cy="192.04" r="3.7" fill="#ffe0a5" /><path d="M273 341q17-11 34 0M1143 341q17-11 34 0" fill="#edf6fa" stroke="#edf6fa" stroke-width="9"/><g transform="translate(575 354) scale(0.65 0.65)" stroke-linecap="round" stroke-linejoin="round"><path d="M-8-22-14-3h12l10-23m3 0 15 21h11L22-29" stroke="#24455e" stroke-width="9" fill="none" /><path d="M-17 0H-2m23 0h18" stroke="#edf8fc" stroke-width="7" /><path d="M-19 6H1m19 0h23" stroke="#426b86" stroke-width="2" /><path d="M-12-60q-10 9-9 24l-2 15q18 7 43 0l-2-17q0-17-12-22z" fill="#5989ab" /><path d="M-13-51-30-38m44-13 16 16" stroke="#5989ab" stroke-width="11" fill="none" /><circle cx="-31" cy="-37" r="5" fill="#24455e" /><circle cx="30" cy="-34" r="5" fill="#24455e" /><path d="M0-53v29" stroke="#e0eff5" stroke-width="1.5" /><circle cx="0" cy="-73" r="11" fill="#efcbb7" /><path d="M-12-76q0-16 15-14 12 1 11 14z" fill="#5989ab" /><path d="M-11-76h25" stroke="#edf5f8" stroke-width="4" /><circle cx="2" cy="-92" r="4" fill="#edf5f8" /><circle cx="5" cy="-71" r="1.3" fill="#314859" /><path d="M1-66q3 2 6 0" stroke="#ad826f" stroke-width="1" fill="none" /><path d="M-10-61h20m-4 0 8 18" stroke="#e7bb9c" stroke-width="6" /></g><g transform="translate(813 369) scale(-0.71 0.71)" stroke-linecap="round" stroke-linejoin="round"><path d="M-8-22-14-3h12l10-23m3 0 15 21h11L22-29" stroke="#24455e" stroke-width="9" fill="none" /><path d="M-17 0H-2m23 0h18" stroke="#edf8fc" stroke-width="7" /><path d="M-19 6H1m19 0h23" stroke="#426b86" stroke-width="2" /><path d="M-12-60q-10 9-9 24l-2 15q18 7 43 0l-2-17q0-17-12-22z" fill="#b789a2" /><path d="M-13-51-30-38m44-13 16 16" stroke="#b789a2" stroke-width="11" fill="none" /><circle cx="-31" cy="-37" r="5" fill="#24455e" /><circle cx="30" cy="-34" r="5" fill="#24455e" /><path d="M0-53v29" stroke="#e0eff5" stroke-width="1.5" /><circle cx="0" cy="-73" r="11" fill="#efcbb7" /><path d="M-12-76q0-16 15-14 12 1 11 14z" fill="#b789a2" /><path d="M-11-76h25" stroke="#edf5f8" stroke-width="4" /><circle cx="2" cy="-92" r="4" fill="#edf5f8" /><circle cx="5" cy="-71" r="1.3" fill="#314859" /><path d="M1-66q3 2 6 0" stroke="#ad826f" stroke-width="1" fill="none" /><path d="M-10-61h20m-4 0 8 18" stroke="#edf7fc" stroke-width="6" /></g><g transform="translate(950 330) scale(0.5 0.5)" stroke-linecap="round" stroke-linejoin="round"><path d="M-8-22-14-3h12l10-23m3 0 15 21h11L22-29" stroke="#24455e" stroke-width="9" fill="none" /><path d="M-17 0H-2m23 0h18" stroke="#edf8fc" stroke-width="7" /><path d="M-19 6H1m19 0h23" stroke="#426b86" stroke-width="2" /><path d="M-12-60q-10 9-9 24l-2 15q18 7 43 0l-2-17q0-17-12-22z" fill="#63959e" /><path d="M-13-51-30-38m44-13 16 16" stroke="#63959e" stroke-width="11" fill="none" /><circle cx="-31" cy="-37" r="5" fill="#24455e" /><circle cx="30" cy="-34" r="5" fill="#24455e" /><path d="M0-53v29" stroke="#e0eff5" stroke-width="1.5" /><circle cx="0" cy="-73" r="11" fill="#efcbb7" /><path d="M-12-76q0-16 15-14 12 1 11 14z" fill="#63959e" /><path d="M-11-76h25" stroke="#edf5f8" stroke-width="4" /><circle cx="2" cy="-92" r="4" fill="#edf5f8" /><circle cx="5" cy="-71" r="1.3" fill="#314859" /><path d="M1-66q3 2 6 0" stroke="#ad826f" stroke-width="1" fill="none" /><path d="M-10-61h20m-4 0 8 18" stroke="#f1d398" stroke-width="6" /></g><g transform="translate(200 405)"><ellipse cx="40" cy="3" rx="48" ry="6" fill="#a2c4d5" opacity=".35" /><path d="M7-12V1m63-13V1M16-19v17m63-17v17" stroke="#52758a" stroke-width="4" stroke-linecap="round" /><path d="M3-24V-9m68-15v15" stroke="#52758a" stroke-width="4" /><path d="M0-29h73v6H0zm0 9h73v6H0z" fill="#a58e76" /><path d="m-3-13 77 0 10 6H6z" fill="#c0a58a" /><path d="M6-7h78v4H6z" fill="#927b69" /><path d="M0-29h73" stroke="#f4fbfd" stroke-width="2" /></g><g transform="translate(1160 405)"><ellipse cx="40" cy="3" rx="48" ry="6" fill="#a2c4d5" opacity=".35" /><path d="M7-12V1m63-13V1M16-19v17m63-17v17" stroke="#52758a" stroke-width="4" stroke-linecap="round" /><path d="M3-24V-9m68-15v15" stroke="#52758a" stroke-width="4" /><path d="M0-29h73v6H0zm0 9h73v6H0z" fill="#a58e76" /><path d="m-3-13 77 0 10 6H6z" fill="#c0a58a" /><path d="M6-7h78v4H6z" fill="#927b69" /><path d="M0-29h73" stroke="#f4fbfd" stroke-width="2" /></g><path d="M315 349C315 448 1135 448 1135 349V371C1135 459 315 459 315 371Z" fill="#eff8fc" stroke="#759fb3" stroke-width="2"/><path d="M315 349C315 448 1135 448 1135 349" fill="none" stroke="#b7737d" stroke-width="5"/></svg></div>
     </div>
@@ -793,6 +800,28 @@ const openInvitation=document.getElementById('open-invitation');
 const weddingMusic=document.getElementById('wedding-music');
 const musicToggle=document.getElementById('music-toggle');
 let musicOptedOut=false;
+const greeting=document.getElementById('greeting'),talk=document.getElementById('greeting-button');
+const initial=talk.textContent;
+let speaking=false,restore=false;
+function finishTalk(){
+ if(!speaking)return;
+ speaking=false;
+ talk.textContent=greeting.ended?initial:'Продолжить просмотр';
+ if(restore&&!musicOptedOut)tryAutoMusic();
+}
+async function toggleTalk(){
+ if(speaking){greeting.pause();return;}
+ restore=!weddingMusic.paused;
+ speaking=true;
+ weddingMusic.pause();
+ talk.textContent='Пауза';
+ try{await greeting.play()}catch(e){finishTalk();talk.textContent='Попробовать ещё раз'}
+}
+greeting.addEventListener('pause',finishTalk);
+greeting.addEventListener('ended',()=>{finishTalk();greeting.load();talk.textContent=initial});
+greeting.addEventListener('error',finishTalk);
+greeting.addEventListener('click',toggleTalk);
+talk.addEventListener('click',toggleTalk);
 let openingStarted=false;
 function updateMusicButton() {
  const playing=!weddingMusic.paused;
@@ -800,13 +829,13 @@ function updateMusicButton() {
  musicToggle.setAttribute('aria-label',playing?'Выключить музыку':'Включить музыку');
 }
 async function tryAutoMusic(){
- if(musicOptedOut||!weddingMusic.paused)return;
+ if(speaking||musicOptedOut||!weddingMusic.paused)return;
  try { await weddingMusic.play(); } catch(e) { /* Browser may require a gesture. */ }
  updateMusicButton();
 }
 function resumeMusicOnGesture(event){
  if(!openingStarted)return;
- if(event.target instanceof Element && event.target.closest('#music-toggle'))return;
+ if(event.target instanceof Element && event.target.closest('#music-toggle,.greeting'))return;
  tryAutoMusic();
 }
 document.addEventListener('pointerdown',resumeMusicOnGesture,{passive:true});
@@ -847,6 +876,7 @@ document.addEventListener('keydown',event=>{
 });
 
 musicToggle.addEventListener('click',async()=>{
+ if(speaking){restore=false;greeting.pause();finishTalk()}
  if(weddingMusic.paused) { musicOptedOut=false; try { await weddingMusic.play(); } catch(e) {} }
  else { musicOptedOut=true; weddingMusic.pause(); }
  updateMusicButton();
